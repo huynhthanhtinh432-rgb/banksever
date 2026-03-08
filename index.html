@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Donate Server</title>
+
+<style>
+
+body{
+background:#0f172a;
+font-family:Arial;
+text-align:center;
+color:white;
+}
+
+.container{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+width:400px;
+margin:auto;
+}
+
+button{
+padding:12px;
+margin:5px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+input{
+padding:10px;
+border-radius:10px;
+border:none;
+width:220px;
+}
+
+img{
+margin-top:20px;
+width:260px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Ủng Hộ Server</h1>
+
+<div class="container">
+
+<p>MB BANK</p>
+<p>0398497303</p>
+<p>HUYNH THANH TINH</p>
+
+<h3>Tên Minecraft</h3>
+
+<input id="player" placeholder="TenPlayer">
+
+<h3>Chọn số tiền</h3>
+
+<button onclick="nap(10000)">10K</button>
+<button onclick="nap(20000)">20K</button>
+<button onclick="nap(50000)">50K</button>
+<button onclick="nap(100000)">100K</button>
+<button onclick="nap(200000)">200K</button>
+<button onclick="nap(500000)">500K</button>
+
+<br>
+
+<img id="qr">
+
+</div>
+
+<script>
+
+function nap(tien){
+
+var player=document.getElementById("player").value;
+
+if(player==""){
+alert("Nhập tên Minecraft!");
+return;
+}
+
+var url="https://img.vietqr.io/image/MB-0398497303-compact2.png?amount="+tien+"&addInfo=NAP-"+player+"&accountName=HUYNH%20THANH%20TINH";
+
+document.getElementById("qr").src=url;
+
+}
+
+</script>
+
+</body>
+</html>
